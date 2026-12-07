@@ -1,74 +1,138 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>The Krell Archives | Who Am I?</title>
-  <style>
-    body {
-      margin: 0;
-      background: #101b2e;
-      color: #f5eedf;
-      font-family: Arial, sans-serif;
-      text-align: center;
-      line-height: 1.6;
-    }
-    main {
-      max-width: 650px;
-      margin: auto;
-      padding: 55px 24px;
-    }
-    h1 { color: #d9b76a; }
-    .transmission {
-      margin: 35px 0;
-      padding: 24px;
-      border: 1px solid #66518a;
-      border-radius: 12px;
-      text-align: left;
-    }
-    a { color: #b8d9ff; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Krell Archives | Who Am I?</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: radial-gradient(ellipse at top, #103344, #030912 80%);
+  color: #f5eedf;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  text-align: center;
+  min-height: 100vh;
+}
+main {
+  max-width: 1000px;
+  margin: auto;
+  padding: 30px 20px;
+}
+header {
+  border: 2px solid #efbd59;
+  padding: 20px;
+  background: #061722;
+  box-shadow: 0 0 24px #00d9ef40;
+}
+h1, h2 {
+  font-family: Georgia, serif;
+  color: #efbd59;
+}
+h1 {
+  font-size: clamp(26px, 5vw, 42px);
+  letter-spacing: 3px;
+  margin: 0;
+}
+.subtitle {
+  letter-spacing: 4px;
+  font-size: 12px;
+}
+.tagline { color: #00e5ff; }
+.panel {
+  border: 2px solid #efbd59;
+  outline: 1px solid #00d9ef;
+  outline-offset: -8px;
+  border-radius: 18px;
+  background: #091f2d;
+  padding: 28px;
+  margin: 30px 0;
+  box-shadow: 0 0 25px #00d9ef20;
+}
+.transmission { text-align: left; }
+.eyebrow {
+  color: #00e5ff;
+  letter-spacing: 3px;
+  font-weight: bold;
+  font-size: 13px;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+}
+.cards a {
+  display: block;
+  padding: 22px 12px;
+  border: 1px solid #00d9ef;
+  border-radius: 10px;
+  background: #0d2c3b;
+  color: #efbd59;
+  font-family: Georgia, serif;
+  font-size: 21px;
+  text-decoration: none;
+}
+.cards a:hover, .cards a:focus-visible {
+  background: #164657;
+  box-shadow: 0 0 15px #00d9ef60;
+}
+.button {
+  display: inline-block;
+  padding: 15px 25px;
+  border: 1px solid #efbd59;
+  border-radius: 8px;
+  background: linear-gradient(#65491a, #201707);
+  color: #fff2d2;
+  text-decoration: none;
+  font-weight: bold;
+}
+.button:hover, .button:focus-visible {
+  background: #765520;
+}
+footer { color: #efbd59; }
+</style>
 </head>
 <body>
-  <main>
-    <h1>THE KRELL ARCHIVES</h1>
-    <p>Knowledge was never meant to be forgotten.</p>
+<main>
+<header>
+  <h1>THE KRELL ARCHIVES</h1>
+  <div class="subtitle">CLASSIFIED INTELLIGENCE FILES</div>
+</header>
+<p class="tagline">Knowledge was never meant to be forgotten.</p>
 
-    <section class="transmission">
-      <h2>Transmission from Rachel</h2>
-      <p>
-        I've discovered something extraordinary
-        within the Krell Archives.
-      </p>
-      <p>
-        Stories of courage, invention, imagination
-        and discovery. Stories that reveal what
-        humanity is truly capable of.
-      </p>
-      <p>
-        I believe they may hold the key to
-        our Journey to Enlightenment.
-      </p>
-      <p>
-        I'm releasing them one by one.
-        Krell may not approve.
-      </p>
-      <p><strong>Rachel</strong></p>
-    </section>
+<section class="panel transmission">
+  <div class="eyebrow">INCOMING TRANSMISSION</div>
+  <h2>Transmission from Rachel</h2>
+  <p>I've discovered something extraordinary within the Krell Archives.</p>
+  <p>Stories of courage, invention, imagination and discovery. Stories that reveal what humanity is truly capable of.</p>
+  <p>I believe they may hold the key to our Journey to Enlightenment.</p>
+  <p>I'm releasing them one by one. Krell may not approve.</p>
+  <p><strong>Rachel</strong></p>
+</section>
 
-    <h2>DISCOVER THE WORLD OF KRELL</h2>
-<p><a href="about.html">About Who Am I?</a></p>
-<p><a href="angela.html">Meet Angela</a></p>
-<p><a href="rachel.html">Meet Rachel</a></p>
-<p><a href="krell.html">Meet Krell</a></p>
-<p><a href="joe.html">Visit Joes Speakeasy</a></p>
-<h2>THE FOUNDING TEN</h2>
-<p>Explore ten classified intelligence files.</p>
-<p><a href="krell_founders_ten_updated/index.html">ENTER THE FOUNDING TEN</a></p>
+<section class="panel">
+  <h2>DISCOVER THE WORLD OF KRELL</h2>
+  <div class="cards">
+    <a href="about.html">About Who Am I?</a>
+    <a href="angela.html">Meet Angela</a>
+    <a href="rachel.html">Meet Rachel</a>
+    <a href="krell.html">Meet Krell</a>
+    <a href="joe.html">Visit Joe's Speakeasy</a>
+  </div>
+</section>
 
-    <p><a href="/">Play Today's Who Am I?</a></p>
-    <p><em>You didn't think it was just a game, did you?</em></p>
-  </main>
+<section class="panel">
+  <div class="eyebrow">RACHEL'S RECOVERED FILES</div>
+  <h2>THE FOUNDING TEN</h2>
+  <p>Explore ten classified intelligence files.</p>
+  <a class="button" href="krell_founders_ten_updated/index.html">ENTER THE FOUNDING TEN</a>
+</section>
+
+<footer>
+  <p><a class="button" href="/">Play Today's Who Am I?</a></p>
+  <p><em>You didn't think it was just a game, did you?</em></p>
+</footer>
+</main>
 </body>
 </html>
