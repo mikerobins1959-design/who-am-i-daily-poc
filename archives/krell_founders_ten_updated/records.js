@@ -195,8 +195,8 @@ window.KRELL_RECORDS = [
       "I played Agatha Christie's Miss Marple in four films."
     ],
     "cluesStatus": "Approved 23 November 2026",
-    "portrait": null,
-    "portraitStatus": "Portrait asset required; no substitute identity image used",
+    "portrait": "assets/margaret-rutherford.png",
+    "portraitStatus": "AI-generated artistic recreation",
     "editorialFlag": ""
   },
   {
