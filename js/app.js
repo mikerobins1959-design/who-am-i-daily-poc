@@ -222,7 +222,19 @@ function checkForDateChange() {
 
 function prepareForAction() {
   const result = synchronizeWithEnvironment();
-  return Boolean(result?.canAct && puzzle);
+  const canAct = Boolean(result?.canAct && puzzle);
+  if (canAct && window.umami) {
+    try {
+      const key = "umami-game-start-" + getLocalDateKey();
+      if (!localStorage.getItem(key)) {
+        window.umami.track("game_start");
+        localStorage.setItem(key, "1");
+      }
+    } catch (error) {
+      console.warn("Analytics unavailable", error);
+    }
+  }
+  return canAct;
 }
 
 function synchronizeWithEnvironment() {
@@ -347,6 +359,7 @@ function makeGuess(selectedOption) {
   if (!prepareForAction()) return;
 
   state = submitGuess(state, puzzle, selectedOption);
+  window.umami?.track("game_complete", { score: state.score });
   saveState();
   renderGame();
   elements.resultPanel.focus();
