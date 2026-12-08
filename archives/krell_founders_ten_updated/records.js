@@ -387,8 +387,8 @@ window.KRELL_RECORDS = [
       "I first appeared in The Dandy in 1937 and later acquired a statue in Dundee."
     ],
     "cluesStatus": "Approved 23 November 2026",
-    "portrait": null,
-    "portraitStatus": "Portrait asset required; no substitute identity image used",
+    "portrait": "assets/desperate-dan.png",
+    "portraitStatus": "AI-generated artistic recreation",
     "editorialFlag": ""
   },
   {
