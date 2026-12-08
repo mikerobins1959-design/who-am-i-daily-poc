@@ -323,8 +323,8 @@ window.KRELL_RECORDS = [
       "I was the television detective famous for returning with 'just one more thing'."
     ],
     "cluesStatus": "Approved 23 November 2026",
-    "portrait": null,
-    "portraitStatus": "Portrait asset required; no substitute identity image used",
+    "portrait": "assets/columbo.png",
+    "portraitStatus": "AI-generated artistic recreation",
     "editorialFlag": ""
   },
   {
