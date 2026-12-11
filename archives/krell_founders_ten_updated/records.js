@@ -455,8 +455,8 @@ window.KRELL_RECORDS = [
       "I piloted Thunderbird 1 in Gerry Anderson's Thunderbirds."
     ],
     "cluesStatus": "Approved 23 November 2026",
-    "portrait": null,
-    "portraitStatus": "Portrait asset required; no substitute identity image used",
+    "portrait": "assets/scott-tracy.png",
+    "portraitStatus": "AI-generated artistic recreation",
     "editorialFlag": ""
   },
   {
@@ -523,8 +523,8 @@ window.KRELL_RECORDS = [
       "I was a Hollywood film star whose invention anticipated important wireless communications technology."
     ],
     "cluesStatus": "Approved 23 November 2026",
-    "portrait": null,
-    "portraitStatus": "Portrait asset required; no substitute identity image used",
+    "portrait": "assets/hedy-lamarr.png",
+    "portraitStatus": "AI-generated artistic recreation",
     "editorialFlag": ""
   },
   {
@@ -591,8 +591,8 @@ window.KRELL_RECORDS = [
       "I was the celebrated Paris entertainer associated with a banana skirt who served the French Resistance."
     ],
     "cluesStatus": "Approved 23 November 2026",
-    "portrait": null,
-    "portraitStatus": "Portrait asset required; no substitute identity image used",
+    "portrait": "assets/josephine-baker.png",
+    "portraitStatus": "AI-generated artistic recreation",
     "editorialFlag": ""
   },
   {
@@ -659,8 +659,8 @@ window.KRELL_RECORDS = [
       "I was the British comedian famous for crying 'Mr Grimsdale!' and beloved in Albania."
     ],
     "cluesStatus": "Approved 23 November 2026",
-    "portrait": null,
-    "portraitStatus": "Portrait asset required; no substitute identity image used",
+    "portrait": "assets/norman-wisdom.png",
+    "portraitStatus": "AI-generated artistic recreation",
     "editorialFlag": ""
   }
 ];
