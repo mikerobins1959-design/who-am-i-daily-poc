@@ -1,6 +1,6 @@
 import { validatePuzzles } from "./js/game.js";
 
-export const CACHE_VERSION = "milestone-3-v1";
+export const CACHE_VERSION = "archives-v2";
 export const PUZZLES_PATH = "./data/puzzles.json";
 export const SHELL_PATHS = Object.freeze([
   "./",
@@ -57,6 +57,10 @@ export function shouldHandleRequest(request, scopeUrl) {
 
   const requestUrl = new URL(request.url);
   const scope = new URL(scopeUrl);
+  if (requestUrl.pathname.startsWith(
+    new URL("./archives/", scopeUrl).pathname
+  )) return false;
+
   return requestUrl.origin === scope.origin && requestUrl.pathname.startsWith(scope.pathname);
 }
 
