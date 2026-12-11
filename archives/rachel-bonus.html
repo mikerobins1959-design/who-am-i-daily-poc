@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rachel's Bonus Mysteries</title>
+<style>
+:root{--bg:#020b13;--blue:#071b2b;--blue2:#0b2c3b;--cyan:#38deeb;--gold:#e6bb66;--gold2:#ba9142;--cream:#f5f0e5;--muted:#b8d2da;--violet:#d0a1fc}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-width:320px;background:radial-gradient(ellipse at 50% 0%,#123b4b 0%,#061925 26%,#020912 82%);color:var(--cream);font:18px/1.68 system-ui,-apple-system,Segoe UI,Arial,sans-serif}a{color:inherit}button{font:inherit}.preview-note{position:relative;padding:11px 18px;background:#17212c;color:#d5ebf0;text-align:center;font-size:13px;letter-spacing:.035em;border-bottom:1px solid #416472}.container{max-width:980px;margin:auto;padding:0 20px 54px}.site-shell{margin-top:23px;background:linear-gradient(160deg,#071f30,#041522 50%,#071c2c);border:2px solid var(--gold2);border-radius:21px;box-shadow:0 0 0 4px #03131e,inset 0 0 0 1px #287e8d,0 14px 50px #000b;overflow:hidden}.site-header{padding:46px clamp(20px,5vw,65px) 38px;text-align:center;background:radial-gradient(ellipse at top,#174354 0%,#092536 48%,#041622 100%);border-bottom:1px solid #5b6a60}.small-mark{display:block;font-size:12px;letter-spacing:.31em;color:var(--cyan);font-weight:750;margin-bottom:13px}h1,h2{font-family:Georgia,Times New Roman,serif}.site-header h1{margin:0 auto 14px;max-width:700px;font-size:clamp(32px,5.5vw,56px);line-height:1.11;font-weight:600;letter-spacing:.004em;color:var(--gold);text-wrap:balance}.site-header .lead{font-size:clamp(18px,2.5vw,23px);color:#f0e8d6;margin:11px 0 26px}.play-button{display:inline-flex;align-items:center;justify-content:center;min-height:53px;padding:13px 28px;border-radius:9px;background:linear-gradient(135deg,#dcb46e,#a67b34);color:#091522;text-decoration:none;font-weight:800;letter-spacing:.045em;box-shadow:0 5px 20px #0007}.play-button:hover,.play-button:focus-visible{filter:brightness(1.12)}.site-header .support{font-size:13px;color:var(--muted);margin:13px 0 0}.quick-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;padding:13px 18px;border-bottom:1px solid #244c5d;background:#081925}.quick-nav a{font-size:14px;text-decoration:none;border:1px solid #31566c;border-radius:20px;padding:5px 13px;color:#bdeaf1}.quick-nav a:hover{background:#133746}.content-section{padding:clamp(25px,4.5vw,48px) clamp(19px,6vw,69px);border-bottom:1px solid #45636a55;scroll-margin-top:18px}.section-kicker{font-size:12px;letter-spacing:.22em;color:var(--cyan);font-weight:750;text-align:center;margin:0 0 13px}.prose{max-width:760px;margin:auto}.prose h2{color:var(--gold);font-size:clamp(25px,3vw,33px);line-height:1.25;margin:0 0 20px;font-weight:500}.prose h3{color:var(--gold);font-size:21px;margin:25px 0 13px}.prose p{margin:0 0 16px}.prose strong{color:#f8dca2;font-weight:750}.prose em{color:#f3dbb2}.prose>p:last-child{margin-bottom:0}.points-grid{max-width:680px;margin:30px auto 0;display:grid;grid-template-columns:repeat(3,1fr);gap:11px}.point-card{background:#103446;border:1px solid var(--cyan);border-radius:10px;display:flex;flex-direction:column;align-items:center;padding:12px;box-shadow:0 0 14px #06b9d318}.point-card strong{color:var(--gold);font-size:38px;line-height:1.2}.point-card span{font-size:13px;color:#e4f2f3;text-align:center}#advice{background:#0c2634;position:relative}#advice:before{content:"";position:absolute;left:16px;top:25px;bottom:25px;border-left:3px solid var(--cyan)}#advice .prose h2{color:#a6ecf4}#advice .prose p:last-child{font-size:16px;color:#c8d7dd}#archives{background:linear-gradient(180deg,#092634,#061d2c)}#archives .prose h2{text-align:center}.archive-games{padding:34px clamp(19px,6vw,69px);border-bottom:1px solid #4e6b72;background:#061725}.archive-label{font-family:Georgia,serif;color:var(--gold);font-size:clamp(25px,3.5vw,36px);text-align:center;letter-spacing:.07em;margin:0}.archive-sub{color:var(--cyan);font-size:13px;letter-spacing:.18em;font-weight:800;text-align:center;margin:6px 0 13px}.archive-deck{max-width:700px;margin:0 auto 22px;text-align:center;color:#d8e7e8}.game-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:15px;max-width:740px;margin:18px auto}.game-card{appearance:none;cursor:pointer;text-align:left;display:flex;flex-direction:column;gap:8px;padding:20px;border-radius:12px;border:1px solid #3188a0;background:linear-gradient(150deg,#103e51,#0d2637);color:var(--cream);min-height:144px}.game-card strong{font:25px Georgia,serif;color:var(--gold)}.game-card span{font-size:15px;color:#c6e5e9}.game-card .mini{font-size:12px;letter-spacing:.12em;color:var(--cyan);font-weight:800}.game-card:hover{border-color:var(--cyan);background:#154858}.transmission{max-width:740px;margin:25px auto 0;border:1px solid #aa6dda;box-shadow:0 0 20px #a445cc26;border-radius:12px;background:linear-gradient(125deg,#221935,#15243a);padding:20px;display:flex;gap:18px;align-items:center}.transmission img{width:135px;height:104px;border-radius:8px;object-fit:cover;object-position:50% 48%;border:1px solid #b379e0;flex:none}.transmission h3{color:#e1b6ff;margin:0 0 4px;font:19px Georgia,serif}.transmission p{font-size:16px;line-height:1.55;font-style:italic;margin:0}.transmission .signature{text-align:right;color:#e2b2ff;font-style:normal;margin-top:6px}.lore-head{text-align:center;padding:39px 20px 0}.lore-head h2{font-family:Georgia,serif;color:var(--cyan);font-size:clamp(21px,3vw,29px);font-weight:500;letter-spacing:.07em;margin:0 0 17px}.lore-nav{max-width:730px;margin:0 auto 8px;display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.lore-nav a,.lore-nav button{text-decoration:none;display:flex;align-items:center;justify-content:center;min-height:70px;padding:10px;border-radius:9px;border:1px solid #477c8b;background:#0d2d3f;color:#f0ece2;font-size:15px;font-weight:650;text-align:center;cursor:pointer}.lore-nav a:hover,.lore-nav button:hover{background:#154457;border-color:var(--cyan)}.story-link{display:block;cursor:pointer;margin:20px auto 0;border:1px solid var(--gold2);color:var(--gold);background:#0c2b38;padding:10px 22px;border-radius:8px}.story-link:hover{filter:brightness(1.2)}#angela,#joe{background:#071b2a}#rachel{background:#0a2331}.ending{background:radial-gradient(circle at bottom,#103b4c,#061b29);text-align:center}.ending .prose h2{text-align:center}.ending .prose{max-width:660px}.tagline{border-top:1px solid #736444;padding:40px 30px 50px;text-align:center;color:var(--gold);font:italic clamp(23px,3vw,32px)/1.4 Georgia,serif;letter-spacing:.004em;background:#040f1b}.page-end{font-size:12px;color:#9bb5bf;text-align:center;margin:25px 0 0}.modal{border:1px solid #ac8d5b;border-radius:12px;background:#0d2534;color:#f0ebe1;max-width:470px;padding:28px;box-shadow:0 16px 70px #000e}.modal h2{font:24px Georgia,serif;color:var(--gold);margin:0 0 11px}.modal button{background:#a58141;border:0;border-radius:6px;padding:9px 16px;font-weight:700;color:#091522;margin-top:14px;cursor:pointer}.modal::backdrop{background:#000a}@media(max-width:670px){body{font-size:16.5px;line-height:1.65}.container{padding:0 9px 34px}.site-shell{margin-top:12px;border-radius:12px}.site-header{padding:34px 18px 29px}.quick-nav{gap:7px}.quick-nav a{font-size:12px;padding:5px 10px}.points-grid{gap:6px}.point-card{padding:10px 5px}.point-card strong{font-size:33px}.game-grid{grid-template-columns:1fr}.game-card{min-height:104px}.transmission{flex-direction:column;align-items:flex-start}.transmission img{width:155px;height:97px}.lore-nav{grid-template-columns:repeat(2,1fr)}.content-section{padding:29px 20px}.archive-games{padding:32px 20px}}
+
+/* Rachel character-page design. Foundation matches approved About/Angela system. */
+.site-header{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.06fr);padding:0;text-align:left;min-height:492px;align-items:stretch;background:#051722}
+.hero-copy{background:radial-gradient(ellipse at 78% 4%,#262542 0%,#08293a 50%,#051724 98%);padding:clamp(28px,4.8vw,58px) clamp(22px,4.8vw,52px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.hero-copy .small-mark{margin:0 0 17px}
+.hero-copy h1{font-size:clamp(54px,7vw,82px);letter-spacing:.045em;line-height:1;color:var(--gold);font-weight:500;margin:0 0 16px}
+.hero-copy .subtitle{font:clamp(26px,3.25vw,35px)/1.17 Georgia,'Times New Roman',serif;color:#f5ead5;margin:0 0 23px}
+.hero-copy .teaser{color:#d7e9ed;font-size:19px;line-height:1.65;margin:0 0 28px;max-width:26ch}
+.hero-copy .play-button{align-self:flex-start}
+.hero-art{position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:center;min-height:490px;background:radial-gradient(circle at 55% 40%,#1e4d56,#100f28 69%,#041622)}
+.hero-art img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover;object-position:center center;display:block;filter:saturate(.9) contrast(1.02)}
+.hero-art:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(0deg,#061724d6,transparent 33%),linear-gradient(90deg,#0617242d,transparent 33%)}
+.art-caption{position:absolute;bottom:21px;left:20px;right:20px;z-index:1;text-align:center;border:1px solid #9d78c5;border-radius:8px;padding:9px 13px;background:#10162bbd;color:#e9ccff;font-size:11px;font-weight:800;letter-spacing:.16em}
+.signal-dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#b47df0;box-shadow:0 0 10px #b77fff;margin-right:9px}
+.rachel-nav{padding:13px 18px;background:#081925;border-bottom:1px solid #72518d;display:flex;justify-content:center;flex-wrap:wrap;gap:9px}
+.rachel-nav a{font-size:13px;line-height:1.35;color:#f0dafa;border:1px solid #7b6097;padding:7px 12px;border-radius:19px;text-decoration:none}
+.rachel-nav a:hover,.rachel-nav a:focus-visible{background:#332445}
+.content-section{padding:44px clamp(20px,6vw,69px);scroll-margin-top:16px}
+.content-section .prose{max-width:735px}
+#introduction{background:linear-gradient(180deg,#071d2b,#061926)}
+#discovery{background:#0a2231}
+#perspective{background:linear-gradient(180deg,#071e2b,#0a2834)}
+#signal{background:linear-gradient(130deg,#111d34,#111f30 55%,#092335);border-top:1px solid #72518d;border-bottom:1px solid #72518d;position:relative}
+#signal::before{content:"";position:absolute;top:27px;bottom:27px;left:18px;width:2px;background:linear-gradient(transparent,#c88aff,transparent);box-shadow:0 0 15px #bd82fa66}
+#signal .prose strong{color:#efd4ff}
+#journey{background:linear-gradient(180deg,#0a2432,#071a29)}
+#journey .prose>p:nth-last-child(4),#journey .prose>p:nth-last-child(5){color:#f7dcaa}
+#journey .prose>p:last-child{color:#e2c8f5}
+.section-kicker{color:#aee7f1}
+#signal .section-kicker{color:#d4acff}
+.prose h2{font-size:clamp(27px,3.4vw,34px)}
+.prose strong{color:#f4d49d}
+.purple-interlude{padding:22px 24px;background:#17172d;border-block:1px solid #6f538e;display:flex;align-items:center;justify-content:center;gap:24px}
+.purple-interlude .light{flex:none;width:36px;height:36px;border:2px solid #d3a5f8;border-radius:50%;background:radial-gradient(circle,#f6ddff 10%,#a047db 45%,#421057 100%);box-shadow:0 0 19px #ad48ef80}
+.purple-interlude p{color:#e5c9f3;margin:0;max-width:580px;font:italic 18px/1.5 Georgia,serif}
+.bottom-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:13px;padding:34px 24px;background:#061724}
+.bottom-actions a,.bottom-actions button{cursor:pointer;border:1px solid #b59761;border-radius:9px;color:#f0d29a;background:#123246;padding:12px 20px;text-decoration:none;font-weight:700;text-align:center}
+.bottom-actions a:hover,.bottom-actions button:hover{background:#174659}
+#previewModal p{font-size:16px}
+@media(max-width:700px){.site-header{grid-template-columns:1fr;min-height:0}.hero-art{min-height:300px;order:-1}.hero-art img{object-fit:cover;object-position:50% 43%}.hero-copy{align-items:center;text-align:center;padding:30px 24px 38px}.hero-copy h1{font-size:clamp(46px,12vw,65px)}.hero-copy .teaser{font-size:18px;max-width:44ch}.hero-copy .play-button{align-self:center}.rachel-nav{gap:7px;padding:12px}.rachel-nav a{font-size:12px;padding:6px 10px}.content-section{padding:30px 21px}.purple-interlude{flex-direction:column;gap:12px;text-align:center;padding:25px 17px}.purple-interlude p{font-size:17px}#signal::before{left:10px}.art-caption{bottom:13px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.bottom-actions button:disabled{cursor:default;opacity:.85;background:#123246}
+</style><script defer src="https://cloud.umami.is/script.js" data-website-id="da4e750f-4f7e-4410-8a62-6418d63d83d4"></script>
+<style>
+.bonus{max-width:850px;margin:30px auto;padding:24px;
+background:#081925;border:2px solid #9d78c5;
+border-radius:16px;color:#f5ead5}
+.bonus h1{color:#e4b85c;font-family:Georgia;
+font-size:clamp(30px,6vw,48px)}
+.bonus .signal{color:#d8b5ff;letter-spacing:2px}
+.bonus button,.bonus a{display:inline-block;
+padding:14px;border:1px solid #9d78c5;
+border-radius:9px;background:#123246;color:#f5ead5;
+font-size:16px;cursor:pointer;text-decoration:none}
+.bonus [hidden]{display:none!important}
+.bonus button:hover{background:#493665}
+.bonus button:disabled{opacity:.5;cursor:default}
+#options{display:grid;grid-template-columns:repeat(2,1fr);
+gap:10px;margin:24px 0}
+#clues{line-height:1.7;font-size:19px}
+#result{color:#e4b85c;font-size:21px}
+@media(max-width:550px){
+#options{grid-template-columns:1fr}
+.bonus{margin:12px;padding:18px}}
+</style>
+</head>
+<body>
+<main class="bonus">
+<p class="signal">RACHEL · RECOVERED MYSTERIES</p>
+<h1>Bonus Mysteries</h1>
+<p>Ready for another challenge?</p>
+<p id="progress"></p>
+<p id="score">Bonus score: 0</p>
+<ol id="clues"></ol>
+<div id="options"></div>
+<p id="result" role="status"></p>
+<button id="clue" hidden>Reveal next clue</button>
+<button id="next" hidden>Next mystery</button>
+<hr>
+<a href="rachel.html">Return to Rachel</a>
+<a href="index.html">The Krell Archives</a>
+<a href="../index.html">Today's challenge</a>
+</main>
+<script>
+const el=id=>document.getElementById(id);
+let puzzles=[], index=0, clue=0, total=0, finished=false;
+
+function track(name,props){
+ try{window.umami?.track(name,props)}catch(e){}
+}
+
+function showClues(){
+ el('clues').replaceChildren();
+ puzzles[index].clues.slice(0,clue+1).forEach(text=>{
+  const li=document.createElement('li');
+  li.textContent=text;
+  el('clues').append(li);
+ });
+ el('clue').hidden=clue===2||finished;
+}
+
+function start(){
+ clue=0;
+ finished=false;
+ const p=puzzles[index];
+ el('progress').textContent='Mystery '+(index+1)+' of '+puzzles.length;
+ el('result').textContent='';
+ el('next').hidden=true;
+ el('options').replaceChildren();
+ const options=[...p.options];
+ for(let i=options.length-1;i>0;i--){
+  const j=Math.floor(Math.random()*(i+1));
+  [options[i],options[j]]=[options[j],options[i]];
+ }
+ options.forEach(answer=>{
+  const b=document.createElement('button');
+  b.textContent=answer;
+  b.onclick=()=>guess(answer);
+  el('options').append(b);
+ });
+ showClues();
+ track('rachel_bonus_start',{mystery:index+1});
+}
+
+function guess(answer){
+ if(finished)return;
+ finished=true;
+ const p=puzzles[index];
+ const points=answer===p.answer?3-clue:0;
+ total+=points;
+ el('score').textContent='Bonus score: '+total;
+ el('result').textContent=(points?'Correct! +'+points+' points.':
+ 'The answer was '+p.answer+'.');
+ el('options').querySelectorAll('button').forEach(b=>b.disabled=true);
+ el('clue').hidden=true;
+ el('next').hidden=false;
+ el('next').textContent=index===puzzles.length-1?
+ 'View final score':'Next mystery';
+ track('rachel_bonus_complete',{mystery:index+1,score:points});
+}
+
+el('clue').onclick=()=>{
+ if(!finished&&clue<2){clue++;showClues()}
+};
+
+el('next').onclick=()=>{
+ index++;
+ if(index<puzzles.length){start();return}
+ el('progress').textContent='All five mysteries completed';
+ el('clues').replaceChildren();
+ el('options').replaceChildren();
+ el('next').hidden=true;
+ el('result').textContent='Final score: '+total+' out of '+(puzzles.length*3);
+ track('rachel_bonus_session_complete',{score:total});
+};
+
+fetch('rachel-bonus-puzzles.json')
+ .then(r=>{if(!r.ok)throw Error();return r.json()})
+ .then(data=>{puzzles=data;start()})
+ .catch(()=>{el('result').textContent='Unable to load mysteries. Please refresh.'});
+</script>
+</body>
+</html>

@@ -1,0 +1,97 @@
+[
+  {
+    "date": "2026-10-20",
+    "answer": "Denzel Washington",
+    "clues": [
+      "Won his first Academy Award for Best Supporting Actor playing Private Trip in the 1989 Civil War film Glory.",
+      "Frequently collaborates with director Antoine Fuqua, starring as Robert McCall in a popular action trilogy.",
+      "Acclaimed American actor who won a Best Actor Oscar for Training Day and starred in Fences and Flight."
+    ],
+    "options": [
+      "Denzel Washington",
+      "Samuel L. Jackson",
+      "Morgan Freeman",
+      "Wesley Snipes",
+      "Will Smith",
+      "Forest Whitaker",
+      "Laurence Fishburne",
+      "Jamie Foxx"
+    ]
+  },
+  {
+    "date": "2026-10-21",
+    "answer": "Winston Churchill",
+    "clues": [
+      "Served as First Lord of the Admiralty during WWI before holding top political offices.",
+      "Led the United Kingdom through most of World War II, famous for his 'V for Victory' sign and speeches.",
+      "British Prime Minister who delivered the 'Finest Hour' speech and appeared on the \u00a35 note."
+    ],
+    "options": [
+      "Winston Churchill",
+      "Clement Attlee",
+      "Neville Chamberlain",
+      "Anthony Eden",
+      "Harold Macmillan",
+      "Franklin D. Roosevelt",
+      "Charles de Gaulle",
+      "Harry S. Truman"
+    ]
+  },
+  {
+    "date": "2026-10-23",
+    "answer": "Lionel Messi",
+    "clues": [
+      "Won seven Ballon d'Or awards before leading his nation to victory at the 2022 FIFA World Cup in Qatar.",
+      "Spent the majority of his legendary career with FC Barcelona, scoring over 600 goals for the club.",
+      "Argentine football icon widely regarded as one of the greatest players of all time."
+    ],
+    "options": [
+      "Lionel Messi",
+      "Cristiano Ronaldo",
+      "Neymar",
+      "Kylian Mbapp\u00e9",
+      "Diego Maradona",
+      "Pel\u00e9",
+      "Ronaldinho",
+      "Zinedine Zidane"
+    ]
+  },
+  {
+    "date": "2026-10-24",
+    "answer": "Julia Roberts",
+    "clues": [
+      "Became an international star after playing Vivian Ward in the iconic 1990 romantic comedy Pretty Woman.",
+      "Won the Academy Award for Best Actress in 2000 for her performance in Erin Brockovich.",
+      "Starred in hit films such as My Best Friend's Wedding, Notting Hill, and Ocean's Eleven."
+    ],
+    "options": [
+      "Julia Roberts",
+      "Sandra Bullock",
+      "Nicole Kidman",
+      "Meg Ryan",
+      "Cameron Diaz",
+      "Reese Witherspoon",
+      "Gwyneth Paltrow",
+      "Jennifer Aniston"
+    ]
+  },
+  {
+    "date": "2026-10-25",
+    "answer": "Julius Caesar",
+    "clues": [
+      "Formed the First Triumvirate with Pompey and Crassus before crossing the Rubicon in 49 BC.",
+      "Conquered Gaul and was appointed dictator for life before his assassination on the Ides of March.",
+      "Famous Roman general and statesman whose actions led to the demise of the Roman Republic."
+    ],
+    "options": [
+      "Julius Caesar",
+      "Augustus",
+      "Mark Antony",
+      "Pompey",
+      "Cleopatra VII",
+      "Brutus",
+      "Scipio Africanus",
+      "Sulla"
+    ]
+  }
+]
