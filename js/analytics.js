@@ -30,7 +30,7 @@
   panel.id = "analytics-preferences";
   panel.setAttribute("aria-label", "Your privacy choices");
   panel.style.cssText =
-    "max-width:760px;margin:24px auto;padding:20px;" +
+    "box-sizing:border-box;width:calc(100% - 32px);max-width:802px;margin:24px auto;padding:20px;" +
     "background:#10202c;color:#e6f7fa;border:1px solid #39717d;" +
     "border-radius:12px;font:16px system-ui;";
 
@@ -70,7 +70,12 @@
     : "Analytics is off until you allow it.";
 
   panel.appendChild(status);
-  document.body.appendChild(panel);
+  const footer = document.querySelector("footer");
+  if (footer) {
+    footer.before(panel);
+  } else {
+    document.body.appendChild(panel);
+  }
 
   window.addEventListener("storage", function (event) {
     if (event.key === key || event.key === null) {
