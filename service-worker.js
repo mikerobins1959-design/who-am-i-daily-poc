@@ -1,6 +1,6 @@
 import { validatePuzzles } from "./js/game.js";
 
-export const CACHE_VERSION = "archives-v2";
+export const CACHE_VERSION = "archives-v3";
 export const PUZZLES_PATH = "./data/puzzles.json";
 export const SHELL_PATHS = Object.freeze([
   "./",
@@ -14,6 +14,7 @@ export const SHELL_PATHS = Object.freeze([
   "./assets/icons/icon-maskable-512.png",
   "./assets/icons/apple-touch-icon-180.png",
   "./js/app.js",
+  "./js/analytics.js",
   "./js/config.js",
   "./js/game.js",
   "./js/info.js",

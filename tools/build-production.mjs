@@ -40,6 +40,7 @@ export const PRODUCTION_FILES = Object.freeze([
   "css/styles.css",
   "data/puzzles.json",
   "js/app.js",
+  "js/analytics.js",
   "js/config.js",
   "js/game.js",
   "js/info.js",
