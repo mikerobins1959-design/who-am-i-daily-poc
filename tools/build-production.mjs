@@ -7,6 +7,7 @@ import { loadAndValidatePuzzles } from "./validate-puzzles.mjs";
 
 export const PRODUCTION_FILES = Object.freeze([
   "index.html",
+  "ads.txt",
     "archives/index.html",
   "archives/about.html",
   "archives/angela.html",
