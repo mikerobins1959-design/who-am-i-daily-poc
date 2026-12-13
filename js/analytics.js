@@ -70,6 +70,27 @@
     : "Analytics is off until you allow it.";
 
   panel.appendChild(status);
+
+  if (choice === "accepted" || choice === "declined") {
+    const details = document.createElement("details");
+    const summary = document.createElement("summary");
+    summary.textContent = choice === "accepted"
+      ? "Analytics: On · Change preferences"
+      : "Analytics: Off · Change preferences";
+    status.remove();
+    heading.style.marginTop = "18px";
+    summary.style.cssText =
+      "cursor:pointer;color:#72dce8;font-size:14px;";
+    details.appendChild(summary);
+
+    while (panel.firstChild) {
+      details.appendChild(panel.firstChild);
+    }
+
+    panel.appendChild(details);
+    panel.style.padding = "12px 16px";
+    panel.style.margin = "16px auto";
+  }
   const footer = document.querySelector("footer");
   if (footer) {
     footer.before(panel);

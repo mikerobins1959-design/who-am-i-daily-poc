@@ -1124,7 +1124,7 @@ main {
   .game-layout > .game-column,
   .game-layout > .state-card {
     grid-column: 1;
-    grid-row: 1 / span 2;
+    grid-row: 1;
   }
 
   .game-layout > .stats-card {
