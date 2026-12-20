@@ -1,6 +1,6 @@
 import { validatePuzzles } from "./js/game.js";
 
-export const CACHE_VERSION = "archives-v6";
+export const CACHE_VERSION = "archives-v7";
 export const PUZZLES_PATH = "./data/puzzles.json";
 export const SHELL_PATHS = Object.freeze([
   "./",
